@@ -235,6 +235,14 @@
                                 </div>
                             </div>
 
+                            <!-- QRIS Preview -->
+                            <div id="qris-payment-section" class="hidden pt-1">
+                                <div class="bg-white border border-amber-200 rounded-xl p-3 text-center">
+                                    <p class="text-xs font-bold text-warung-brown mb-2">Scan QRIS untuk membayar</p>
+                                    <img src="assets/qris-nanda-ferdiansyah.png" alt="Kode QRIS pembayaran" class="mx-auto w-full max-w-[220px] max-h-[260px] object-contain rounded-lg">
+                                </div>
+                            </div>
+
                             <!-- Cash Input Section -->
                             <div id="cash-payment-section" class="space-y-2 pt-1">
                                 <div class="flex items-center justify-between gap-2">
@@ -835,6 +843,7 @@
                 }
             });
             document.getElementById('cash-payment-section').classList.toggle('hidden', method !== 'Tunai');
+            document.getElementById('qris-payment-section').classList.toggle('hidden', method !== 'QRIS');
         }
 
         function setQuickCash(amount) {
@@ -1181,4 +1190,4 @@
     </script>
 </body>
 </html>
-        }
+        
